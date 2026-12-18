@@ -1,0 +1,8 @@
+gudang_kredit:
+  target: lokal
+  outputs:
+    lokal:
+      type: duckdb
+      path: ../data/kredit.duckdb
+      schema: main
+      threads: 2

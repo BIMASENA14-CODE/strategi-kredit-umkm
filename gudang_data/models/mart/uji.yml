@@ -1,0 +1,31 @@
+version: 2
+models:
+  - name: dim_sektor
+    columns:
+      - name: id_sektor
+        data_tests: [unique, not_null]
+  - name: dim_wilayah
+    columns:
+      - name: id_wilayah
+        data_tests: [unique, not_null]
+  - name: fct_pinjaman
+    description: Tabel fakta, satu baris per pinjaman
+    columns:
+      - name: id_pinjaman
+        data_tests: [unique, not_null]
+      - name: id_sektor
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_sektor'), field: id_sektor}
+      - name: id_wilayah
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_wilayah'), field: id_wilayah}
+      - name: macet
+        data_tests:
+          - accepted_values:
+              arguments: {values: [0, 1], quote: false}
+      - name: plafon
+        data_tests: [not_null]
+      - name: tanggal_cair
+        data_tests: [not_null]

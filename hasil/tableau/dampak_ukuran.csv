@@ -1,0 +1,5 @@
+ukuran_pinjaman,jumlah_diajukan,porsi_ditolak,porsi_macet,laba_per_100_dolar
+sampai $25 ribu,69296,0.750274,0.43597,-6.46561
+$25-50 ribu,47009,0.397945,0.467613,-10.2703
+$50-150 ribu,35355,0.0283128,0.369764,-3.26597
+di atas $150 ribu,25811,0,0.31134,3.26433

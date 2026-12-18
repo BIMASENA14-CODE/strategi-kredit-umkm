@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: mentah
+    schema: mentah
+    tables:
+      - name: pinjaman
+        description: Data pinjaman SBA apa adanya, semua kolom masih teks

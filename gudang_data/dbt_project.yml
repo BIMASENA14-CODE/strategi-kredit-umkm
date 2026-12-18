@@ -1,0 +1,12 @@
+name: gudang_kredit
+version: "1.0"
+profile: gudang_kredit
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+models:
+  gudang_kredit:
+    staging:
+      +materialized: view
+    mart:
+      +materialized: table

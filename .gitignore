@@ -1,0 +1,13 @@
+# data mentah dan database dibuat ulang lewat src/jalankan_semua.py
+data/
+gudang_data/target/
+gudang_data/logs/
+gudang_data/dbt_packages/
+gudang_data/.user.yml
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
